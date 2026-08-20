@@ -5,7 +5,7 @@ import { useAuth } from "../../context/AuthContext";
 import ComponentPreview from "../../components/preview/ComponentPreview";
 import ProductPreview from "../../components/catalog/ProductPreview";
 export default function History() {
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   const [items, setItems] = useState([]);
   const [activeTab, setActiveTab] = useState("pending");
   const [loading, setLoading] = useState(true);

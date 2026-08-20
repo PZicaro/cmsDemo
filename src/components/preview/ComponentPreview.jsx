@@ -6,17 +6,17 @@ import { ShoppingBag, Leaf, Mail, Star } from "lucide-react";
 // fotos reais nem de chamadas externas, então continua 100% offline.
 
 const CATEGORY_IMAGES = {
-  "velas & aromas": "/cms/products/vela.svg",
-  "cerâmica": "/cms/products/vaso.svg",
-  "têxteis": "/cms/products/manta.svg",
-  "plantas & vasos": "/cms/products/suculentas.svg",
+  "velas & aromas": "/products/vela.svg",
+  "cerâmica": "/products/vaso.svg",
+  "têxteis": "/products/manta.svg",
+  "plantas & vasos": "/products/suculentas.svg",
 };
 
 const FEATURED_IMAGES = [
-  "/cms/products/vela.svg",
-  "/cms/products/vaso.svg",
-  "/cms/products/manta.svg",
-  "/cms/products/suculentas.svg",
+  "/products/vela.svg",
+  "/products/vaso.svg",
+  "/products/manta.svg",
+  "/products/suculentas.svg",
 ];
 
 const AVATAR_COLORS = ["#5B5BD6", "#30A46C", "#F1A10D"];
@@ -99,7 +99,7 @@ function ComponentPreview({ componentData, texts }) {
         </div>
 
         <img
-          src="/cms/products/hero-still-life.svg"
+          src="/products/hero-still-life.svg"
           alt="Composição decorativa com vaso, planta e vela"
           className="hidden md:block w-64 h-64 shrink-0 drop-shadow-2xl ml-auto"
         />

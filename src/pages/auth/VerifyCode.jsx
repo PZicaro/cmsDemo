@@ -9,7 +9,7 @@ import FeedbackModal from "../../components/modals/FeedbackModal";
 
 export default function VerifyCode() {
 
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
 
   const navigate = useNavigate();
 
@@ -167,7 +167,7 @@ export default function VerifyCode() {
       showSuccess(
         "Sucesso!",
         "Senha alterada com sucesso!",
-        () => navigate("/cms/login")
+        () => navigate("/login")
       );
 
     } catch (error) {
@@ -290,7 +290,7 @@ export default function VerifyCode() {
         ">
 
           <Link
-            to="/cms/login"
+            to="/login"
             className="
             text-xs
             text-dark/60

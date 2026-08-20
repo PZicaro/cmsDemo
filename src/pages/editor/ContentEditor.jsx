@@ -12,7 +12,7 @@ import Paragraph from "@tiptap/extension-paragraph";
 import ComponentPreview from "../../components/preview/ComponentPreview";
 import FeedbackModal from  "../../components/modals/FeedbackModal"
 export default function ContentEditor() {
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   
   const { id } = useParams();
   const navigate = useNavigate();
@@ -368,8 +368,8 @@ useEffect(() => {
                   <img
                     src={
                       language === "pt-br"
-                        ? "/cms/img/br.png"
-                        : "/cms/img/us.png"
+                        ? "/img/br.png"
+                        : "/img/us.png"
                     }
                     alt="flag"
                     className="w-full h-full object-cover rounded-full"
@@ -433,7 +433,7 @@ useEffect(() => {
           >
             <div className="w-[20px] h-[20px]">
               <img
-                src="/cms/img/icons8-lixeira-cheia-50.png"
+                src="/img/icons8-lixeira-cheia-50.png"
                 className="w-full h-full"
               />
             </div>
@@ -536,7 +536,7 @@ useEffect(() => {
                         className="absolute top-2 right-2 text-gray-400 hover:text-red-500"
                       >
                             <div className="w-[20px] h-[20px] ">
-                              <img className="w-full h-full" src="/cms/img/icons8-lixeira-cheia-50.png"/>
+                              <img className="w-full h-full" src="/img/icons8-lixeira-cheia-50.png"/>
                             </div>
                       </button>
                     )}

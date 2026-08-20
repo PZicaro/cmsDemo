@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 
 export default function ProductPreview({ products = [] }) {
-    const API_URL = import.meta.env.VITE_API_URL;
+    const API_URL = import.meta.env.VITE_API_URL || "";
     useEffect(() => {
         console.log("preview", products);
     }, [products]);

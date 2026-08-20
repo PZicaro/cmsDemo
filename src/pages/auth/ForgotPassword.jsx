@@ -5,7 +5,7 @@ import AuthInput from "../../components/auth/AuthInput";
 import AuthButton from "../../components/auth/AuthButton";
 
 export default function ForgotPassword() {
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   const [email, setEmail] = useState("");
   const [loading, setLoading] = useState(false);
 
@@ -43,7 +43,7 @@ export default function ForgotPassword() {
 
       // envia email para próxima tela
       navigate(
-        "/cms/verify-code",
+        "/verify-code",
         {
           state: {
             email
@@ -91,7 +91,7 @@ export default function ForgotPassword() {
 
         <div className="mt-8 text-center">
           <Link
-            to="/cms/login"
+            to="/login"
             className="text-xs text-dark/60 underline hover:text-dark transition-opacity"
           >
             Voltar para o Login

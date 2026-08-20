@@ -8,7 +8,7 @@ import AuthInput from "../../components/auth/AuthInput";
 import AuthButton from "../../components/auth/AuthButton";
 
 export default function Login() {
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -54,7 +54,7 @@ export default function Login() {
 
       login(data.user, data.token);
 
-      navigate("/cms/customization");
+      navigate("/customization");
     } catch (err) {
       console.error(err);
       setError("Erro ao conectar com o servidor.");
@@ -128,14 +128,14 @@ export default function Login() {
 
         <div className="mt-8 flex flex-col items-center gap-4">
           <Link
-            to="/cms/forgot-password"
+            to="/forgot-password"
             className="text-xs text-dark/60 underline hover:text-dark"
           >
             Esqueceu a senha?
           </Link>
 
           <Link
-            to="/cms/register"
+            to="/register"
             className="text-xs text-primary font-bold hover:opacity-80"
           >
             Crie uma conta

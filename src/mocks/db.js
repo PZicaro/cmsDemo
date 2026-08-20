@@ -240,9 +240,9 @@ export const products = [
       { value: 3, label: "Aromas" },
     ],
     variants: [
-      { id: 1, label: "Lavanda", color: "#8B7EC8", image: "/cms/products/vela.svg", isFeatured: true },
-      { id: 2, label: "Sândalo", color: "#B08968", image: "/cms/products/vela.svg", isFeatured: false },
-      { id: 3, label: "Âmbar", color: "#C97C4F", image: "/cms/products/vela.svg", isFeatured: false },
+      { id: 1, label: "Lavanda", color: "#8B7EC8", image: "/products/vela.svg", isFeatured: true },
+      { id: 2, label: "Sândalo", color: "#B08968", image: "/products/vela.svg", isFeatured: false },
+      { id: 3, label: "Âmbar", color: "#C97C4F", image: "/products/vela.svg", isFeatured: false },
     ],
   }),
   product({
@@ -257,8 +257,8 @@ export const products = [
       { value: 3, label: "Aromas" },
     ],
     variants: [
-      { id: 4, label: "Lavanda", color: "#8B7EC8", image: "/cms/products/vela.svg", isFeatured: true },
-      { id: 5, label: "Âmbar", color: "#C97C4F", image: "/cms/products/vela.svg", isFeatured: false },
+      { id: 4, label: "Lavanda", color: "#8B7EC8", image: "/products/vela.svg", isFeatured: true },
+      { id: 5, label: "Âmbar", color: "#C97C4F", image: "/products/vela.svg", isFeatured: false },
     ],
   }),
   product({
@@ -273,9 +273,9 @@ export const products = [
       { value: 1, label: "Peça única" },
     ],
     variants: [
-      { id: 6, label: "Terracota", color: "#C4623B", image: "/cms/products/vaso.svg", isFeatured: true },
-      { id: 7, label: "Areia", color: "#D9C7A8", image: "/cms/products/vaso.svg", isFeatured: false },
-      { id: 8, label: "Musgo", color: "#8A9A78", image: "/cms/products/vaso.svg", isFeatured: false },
+      { id: 6, label: "Terracota", color: "#C4623B", image: "/products/vaso.svg", isFeatured: true },
+      { id: 7, label: "Areia", color: "#D9C7A8", image: "/products/vaso.svg", isFeatured: false },
+      { id: 8, label: "Musgo", color: "#8A9A78", image: "/products/vaso.svg", isFeatured: false },
     ],
   }),
   product({
@@ -290,8 +290,8 @@ export const products = [
       { value: 1, label: "Peça única" },
     ],
     variants: [
-      { id: 9, label: "Terracota", color: "#C4623B", image: "/cms/products/vaso.svg", isFeatured: true },
-      { id: 10, label: "Musgo", color: "#8A9A78", image: "/cms/products/vaso.svg", isFeatured: false },
+      { id: 9, label: "Terracota", color: "#C4623B", image: "/products/vaso.svg", isFeatured: true },
+      { id: 10, label: "Musgo", color: "#8A9A78", image: "/products/vaso.svg", isFeatured: false },
     ],
   }),
   product({
@@ -306,9 +306,9 @@ export const products = [
       { value: "100%", label: "Linho" },
     ],
     variants: [
-      { id: 11, label: "Cru", color: "#E8DFCF", image: "/cms/products/manta.svg", isFeatured: true },
-      { id: 12, label: "Grafite", color: "#4A4540", image: "/cms/products/manta.svg", isFeatured: false },
-      { id: 13, label: "Terracota", color: "#C4623B", image: "/cms/products/manta.svg", isFeatured: false },
+      { id: 11, label: "Cru", color: "#E8DFCF", image: "/products/manta.svg", isFeatured: true },
+      { id: 12, label: "Grafite", color: "#4A4540", image: "/products/manta.svg", isFeatured: false },
+      { id: 13, label: "Terracota", color: "#C4623B", image: "/products/manta.svg", isFeatured: false },
     ],
   }),
   product({
@@ -320,8 +320,8 @@ export const products = [
     description: "Capa em algodão encorpado com enchimento de fibra siliconada antialérgica.",
     specs: [{ value: "45x45", label: "Tamanho (cm)" }],
     variants: [
-      { id: 14, label: "Musgo", color: "#8A9A78", image: "/cms/products/almofada.svg", isFeatured: true },
-      { id: 15, label: "Grafite", color: "#4A4540", image: "/cms/products/almofada.svg", isFeatured: false },
+      { id: 14, label: "Musgo", color: "#8A9A78", image: "/products/almofada.svg", isFeatured: true },
+      { id: 15, label: "Grafite", color: "#4A4540", image: "/products/almofada.svg", isFeatured: false },
     ],
   }),
   product({
@@ -336,7 +336,7 @@ export const products = [
       { value: "8cm", label: "Vaso" },
     ],
     status: "pending",
-    variants: [{ id: 16, label: "Trio Sortido", color: "#6B8E4E", image: "/cms/products/suculentas.svg", isFeatured: true }],
+    variants: [{ id: 16, label: "Trio Sortido", color: "#6B8E4E", image: "/products/suculentas.svg", isFeatured: true }],
   }),
   product({
     title: "Difusor de Aromas Nimbus",
@@ -350,8 +350,8 @@ export const products = [
       { value: 2, label: "Aromas" },
     ],
     variants: [
-      { id: 17, label: "Capim-limão", color: "#A3B86C", image: "/cms/products/difusor.svg", isFeatured: true },
-      { id: 18, label: "Madeira", color: "#8B6B4A", image: "/cms/products/difusor.svg", isFeatured: false },
+      { id: 17, label: "Capim-limão", color: "#A3B86C", image: "/products/difusor.svg", isFeatured: true },
+      { id: 18, label: "Madeira", color: "#8B6B4A", image: "/products/difusor.svg", isFeatured: false },
     ],
   }),
   product({
@@ -363,6 +363,6 @@ export const products = [
     description: "Cesto em fibra de bananeira, ótimo para plantas, mantas ou revistas.",
     status: "rejected",
     specs: [{ value: "30cm", label: "Diâmetro" }],
-    variants: [{ id: 19, label: "Natural", color: "#C9A876", image: "/cms/products/cesto.svg", isFeatured: true }],
+    variants: [{ id: 19, label: "Natural", color: "#C9A876", image: "/products/cesto.svg", isFeatured: true }],
   }),
 ];

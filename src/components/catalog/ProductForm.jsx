@@ -4,7 +4,7 @@ import StarterKit from "@tiptap/starter-kit";
 import { X, Image as ImageIcon, Info, ChevronDown, Save, Plus, Trash2, HelpCircle, Sparkles, Layers, Upload } from "lucide-react";
 
 const CustomSelect = ({ label, value, options, onChange, placeholder, disabled, required }) => {
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   const [isOpen, setIsOpen] = useState(false);
   const containerRef = useRef(null);
 
@@ -53,7 +53,7 @@ const CustomSelect = ({ label, value, options, onChange, placeholder, disabled, 
 };
 
 export default function ProductForm({ onClose, onSave, initialData, isReadOnly, onChange }) {
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   const [formData, setFormData] = useState({
     title: "",
     tagline: "",

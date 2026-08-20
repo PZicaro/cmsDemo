@@ -6,7 +6,7 @@ const AuthContext = createContext();
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -40,10 +40,10 @@ export function AuthProvider({ children }) {
 
         if (
           data.user.role === "no_permission" &&
-          location.pathname !== "/cms/profile" &&
-          location.pathname !== "/cms/sem-permissao"
+          location.pathname !== "/profile" &&
+          location.pathname !== "/sem-permissao"
         ) {
-          navigate("/cms/sem-permissao");
+          navigate("/sem-permissao");
         }
 
       } catch (error) {
@@ -78,7 +78,7 @@ export function AuthProvider({ children }) {
     localStorage.removeItem("user");
     setUser(null);
 
-    navigate("/cms/login");
+    navigate("/login");
   }
 
   return (

@@ -10,7 +10,7 @@ import { useAuth } from "../../context/AuthContext";
 import FeedbackModal from "../../components/modals/FeedbackModal";
 
 export default function Profile() {
-  const BASE_URL = import.meta.env.VITE_API_URL;
+  const BASE_URL = import.meta.env.VITE_API_URL || "";
   const { user, setUser } = useAuth();
 
   const [isEditing, setIsEditing] = useState(false);
@@ -37,7 +37,7 @@ export default function Profile() {
     confirmPassword: ""
   });
 
-    const API_URL = import.meta.env.VITE_API_URL;
+    const API_URL = import.meta.env.VITE_API_URL || "";
 
 
   useEffect(() => {
@@ -200,7 +200,7 @@ export default function Profile() {
                     src={
                       user?.image_url
                         ? `${BASE_URL}/storage/${user.image_url}`
-                        : "/cms/img/icon.svg"
+                        : "/img/icon.svg"
                     }
                     alt="Perfil"
                     className="w-full h-full object-cover rounded-full"

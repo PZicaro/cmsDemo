@@ -34,14 +34,14 @@ function PrivateRoute({ roles = [] }) {
   }
 
   if (!signed) {
-    return <Navigate to="/cms/login" replace />;
+    return <Navigate to="/login" replace />;
   }
 
   if (
     roles.length > 0 &&
     !roles.includes(user?.role)
   ) {
-    return <Navigate to="/cms/sem-permissao" replace />;
+    return <Navigate to="/sem-permissao" replace />;
   }
 
   return <Outlet />;
@@ -52,44 +52,44 @@ export default function AppRoutes() {
     <AuthProvider>
         <Routes>
           {/* públicas */}
-          <Route path="/cms/login" element={<Login />} />
-          <Route path="/cms/register" element={<Register />} />
-          <Route path="/cms/forgot-password" element={<ForgotPassword />} />
-          <Route path="/cms/verify-code" element={<VerifyCode />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
+          <Route path="/forgot-password" element={<ForgotPassword />} />
+          <Route path="/verify-code" element={<VerifyCode />} />
 
           {/* privadas */}
             
-          <Route path="/cms/" element={<AppLayout />}>
+          <Route path="/" element={<AppLayout />}>
 
             {/* Rotas privadas */}
             <Route element={<PrivateRoute />}>
 
               <Route
                 index
-                element={<Navigate to="/cms/customization" replace />}
+                element={<Navigate to="/customization" replace />}
               />
 
               <Route
-                path="/cms/customization"
+                path="/customization"
                 element={<Customization />}
               />
               <Route
-                path="/cms/contentEditor/:id"
+                path="/contentEditor/:id"
                 element={<ContentEditor />}
               />
 
               <Route
-                path="/cms/catalog"
+                path="/catalog"
                 element={<ProductCatalog />}
               />
 
               <Route
-                path="/cms/history"
+                path="/history"
                 element={<History />}
               />
 
               <Route
-                path="/cms/profile"
+                path="/profile"
                 element={<Profile />}
               />
 
@@ -100,19 +100,19 @@ export default function AppRoutes() {
             <Route element={<PrivateRoute roles={["admin"]} />}>
 
               <Route
-                path="/cms/queue"
+                path="/queue"
                 element={<ReviewQueue />}
               />
 
             </Route>
 
             <Route
-              path="/cms/sem-permissao"
+              path="/sem-permissao"
               element={<NoPermission />}
             />
 
             </Route>
-          <Route path="*" element={<Navigate to="/cms/login" replace />} />
+          <Route path="*" element={<Navigate to="/login" replace />} />
           
         </Routes>
     </AuthProvider>

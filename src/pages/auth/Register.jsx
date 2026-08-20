@@ -7,7 +7,7 @@ import AuthButton from "../../components/auth/AuthButton";
 import FeedbackModal from "../../components/modals/FeedbackModal";
 
 export default function Register() {
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   
   const navigate = useNavigate();
 
@@ -51,7 +51,7 @@ export default function Register() {
     }));
 
     if (currentType === "success") {
-      navigate("/cms/login");
+      navigate("/login");
     }
   }
 

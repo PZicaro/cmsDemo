@@ -9,7 +9,7 @@ export default function Customization() {
   const [selectedComponentId, setSelectedComponentId] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   const navigate = useNavigate();
 
   const pageOrder = ["Home", "Loja", "Sobre", "Contato"];
@@ -81,7 +81,7 @@ export default function Customization() {
     if (!canAdvance) return;
 
     navigate(
-      `/cms/contentEditor/${selectedComponentId}`
+      `/contentEditor/${selectedComponentId}`
     );
   };
 

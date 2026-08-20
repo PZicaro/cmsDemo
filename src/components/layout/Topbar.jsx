@@ -12,13 +12,13 @@ import {
 
 import { useAuth } from "../../context/AuthContext";
 
-const BASE_URL = import.meta.env.VITE_API_URL;
+const BASE_URL = import.meta.env.VITE_API_URL || "";
 
 const NAV = [
-  { to: "/cms/customization", label: "Personalizações", icon: LayoutGrid, roles: ["admin", "editor"] },
-  { to: "/cms/catalog", label: "Produtos", icon: Package, roles: ["admin", "editor"] },
-  { to: "/cms/queue", label: "Análise", icon: Search, roles: ["admin"] },
-  { to: "/cms/history", label: "Histórico", icon: History, roles: ["admin", "editor"] },
+  { to: "/customization", label: "Personalizações", icon: LayoutGrid, roles: ["admin", "editor"] },
+  { to: "/catalog", label: "Produtos", icon: Package, roles: ["admin", "editor"] },
+  { to: "/queue", label: "Análise", icon: Search, roles: ["admin"] },
+  { to: "/history", label: "Histórico", icon: History, roles: ["admin", "editor"] },
 ];
 
 export default function Topbar() {
@@ -31,7 +31,7 @@ export default function Topbar() {
   return (
     <header className="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-dark/10 text-dark">
       <div className="max-w-[1600px] mx-auto flex items-center gap-8 px-6 h-16">
-        <Link to="/cms/customization" className="flex items-center gap-2 shrink-0">
+        <Link to="/customization" className="flex items-center gap-2 shrink-0">
           <Feather className="w-5 h-5 text-primary" />
           <span className="font-nobel text-lg">Nimbus Studio</span>
         </Link>
@@ -66,17 +66,17 @@ export default function Topbar() {
 
         <div className="flex items-center gap-1 shrink-0">
           <NavLink
-            to="/cms/profile"
+            to="/profile"
             title="Ver perfil"
             className="flex items-center gap-2 pl-1 pr-3 py-1 rounded-full hover:bg-surface transition-colors"
           >
             <div className="w-8 h-8 rounded-full overflow-hidden border border-dark/10 bg-surface shrink-0">
               <img
-                src={user?.image_url ? `${BASE_URL}/storage/${user.image_url}` : "/cms/img/icon.svg"}
+                src={user?.image_url ? `${BASE_URL}/storage/${user.image_url}` : "/img/icon.svg"}
                 alt="Perfil"
                 className="w-full h-full object-cover"
                 onError={(e) => {
-                  e.target.src = "/cms/img/icon.svg";
+                  e.target.src = "/img/icon.svg";
                 }}
               />
             </div>
@@ -87,7 +87,7 @@ export default function Topbar() {
           </NavLink>
 
           <NavLink
-            to="/cms/profile"
+            to="/profile"
             title="Configurar"
             className="w-9 h-9 flex items-center justify-center rounded-full hover:bg-surface transition-colors text-dark/50 hover:text-dark"
           >

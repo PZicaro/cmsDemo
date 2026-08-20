@@ -4,7 +4,7 @@ import ConfirmModal from "../modals/ConfirmModal";
 
 export default function ProductTableRow({ product, onEdit, onView, onDelete, isCompact }) {
 
-    const API_URL = import.meta.env.VITE_API_URL;
+    const API_URL = import.meta.env.VITE_API_URL || "";
     const [isConfirmOpen, setIsConfirmOpen] = useState(false);
 
     const totalVariants = product.variants?.length || 0;

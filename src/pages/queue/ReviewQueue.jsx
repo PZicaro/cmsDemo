@@ -8,7 +8,7 @@ import ComponentPreview from "../../components/preview/ComponentPreview";
 import ProductPreview from "../../components/catalog/ProductPreview"
 import { CheckCircle2, X } from "lucide-react";
 export default function ReviewQueue() {
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL || "";
   const [items, setItems] = useState([]);
   const [activeTab, setActiveTab] = useState("pending");
   const [rejectingItem, setRejectingItem] = useState(null);
