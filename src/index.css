@@ -1,21 +1,27 @@
 @import "tailwindcss";
 
+/* Paleta e tipografia do CMS (youfollow/admin) — mesmos tokens de antes
+   (primary/dark/sidebar/surface), só que apontando pras cores novas, pra
+   não precisar trocar classe por classe em cada componente. Os previews
+   da loja fictícia "Nimbus Casa" (ComponentPreview/ProductPreview/
+   CatalogPreview) usam hex fixos no próprio código — não passam por aqui
+   de propósito, continuam com a marca deles. */
 @theme {
-  --color-primary:    #5B5BD6;
-  --color-sidebar:    #F4F4F5;
+  --color-primary:    #F58223;
+  --color-sidebar:    #EEF3F9;
   --color-background: #FFFFFF;
-  --color-surface:    #FAFAFA;
-  --color-dark:       #18181B;
+  --color-surface:    #F7F9FC;
+  --color-dark:       #0A2C5C;
   --color-danger:     #E5484D;
   --color-success:    #30A46C;
   --color-warning:    #F1A10D;
 
-  --font-sans: "Inter", sans-serif;
-  --font-nobel: "Inter", sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-nobel: "Plus Jakarta Sans", system-ui, sans-serif;
 }
 
 .font-nobel {
-  font-family: "Inter", sans-serif;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
   font-weight: 700;
   letter-spacing: -0.02em;
   -webkit-font-smoothing: antialiased;

@@ -5,18 +5,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary:    "#5B5BD6",
-        sidebar:    "#F4F4F5",
+        primary:    "#F58223",
+        sidebar:    "#EEF3F9",
         background: "#FFFFFF",
-        surface:    "#FAFAFA",
-        dark:       "#18181B",
+        surface:    "#F7F9FC",
+        dark:       "#0A2C5C",
         danger:     "#E5484D",
         success:    "#30A46C",
         warning:    "#F1A10D",
       },
       fontFamily: {
-        sans: ["Inter", "sans-serif"],
-        nobel: ["Inter", "sans-serif"],
+        sans: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
+        nobel: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
       },
     },
   },
