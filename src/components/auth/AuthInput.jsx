@@ -13,7 +13,7 @@ export default function AuthInput({
 
   return (
     <div className="mb-5">
-      <label className="block text-[10px] text-dark/50 uppercase font-bold mb-2 tracking-[0.2em]">
+      <label className="mb-1.5 block text-xs font-bold uppercase tracking-wider text-slate-500">
         {label}
       </label>
 
@@ -28,10 +28,10 @@ export default function AuthInput({
               : type
           }
           className={`
-            w-full bg-surface border border-dark/10 px-4 py-3 rounded-xl
+            w-full border border-slate-200 px-4 py-2.5 rounded-xl
             outline-none text-dark text-sm
-            focus:ring-2 focus:ring-primary/40 focus:border-primary/40
-            transition-all
+            transition-colors
+            focus:border-primary/60 focus:ring-2 focus:ring-primary/10
             placeholder:text-dark/30
             ${isPassword ? "pr-12" : ""}
           `}

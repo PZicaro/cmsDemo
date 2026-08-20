@@ -12,6 +12,9 @@
   --color-background: #FFFFFF;
   --color-surface:    #F7F9FC;
   --color-dark:       #0A2C5C;
+  /* tom mais escuro, igual ao navy-950 do admin — usado só no fundo da
+     tela de login, pra bater exatamente com o Login.tsx do youfollow/admin */
+  --color-dark-950:   #04162E;
   --color-danger:     #E5484D;
   --color-success:    #30A46C;
   --color-warning:    #F1A10D;
