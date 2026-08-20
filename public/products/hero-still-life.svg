@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <ellipse cx="200" cy="345" rx="150" ry="16" fill="#00000022"/>
+
+  <!-- vaso com planta, ao fundo -->
+  <g transform="translate(20 40)">
+    <path d="M40 190 L120 190 L108 280 a40 18 0 0 1 -68 0 Z" fill="#FFFFFF" opacity="0.85"/>
+    <ellipse cx="80" cy="190" rx="40" ry="12" fill="#F4F4F5" opacity="0.85"/>
+    <path d="M80 182 C 50 145, 50 100, 78 75" fill="none" stroke="#8FD4B0" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+    <path d="M80 182 C 110 140, 118 95, 92 65" fill="none" stroke="#8FD4B0" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+    <ellipse cx="78" cy="70" rx="13" ry="20" fill="#30A46C" opacity="0.9" transform="rotate(-15 78 70)"/>
+    <ellipse cx="93" cy="60" rx="13" ry="20" fill="#8FD4B0" opacity="0.9" transform="rotate(12 93 60)"/>
+  </g>
+
+  <!-- vela, em destaque -->
+  <g transform="translate(190 120)">
+    <rect x="0" y="60" width="120" height="140" rx="14" fill="#FFFFFF"/>
+    <rect x="0" y="60" width="120" height="22" rx="11" fill="#FFFFFF"/>
+    <line x1="60" y1="60" x2="60" y2="30" stroke="#27272A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M60 28 c-13 -16 -13 -30 0 -42 c13 12 13 26 0 42 z" fill="#F1A10D"/>
+    <path d="M60 20 c-6 -8 -6 -15 0 -21 c6 6 6 13 0 21 z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- galho decorativo -->
+  <path d="M300 330 C 320 260, 300 200, 260 170" fill="none" stroke="#5B5BD6" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="270" cy="190" rx="10" ry="16" fill="#F1A10D" opacity="0.7" transform="rotate(-30 270 190)"/>
+  <ellipse cx="290" cy="230" rx="10" ry="16" fill="#F1A10D" opacity="0.7" transform="rotate(-10 290 230)"/>
+</svg>

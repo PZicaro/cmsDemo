@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary:    #5B5BD6;
+  --color-sidebar:    #F4F4F5;
+  --color-background: #FFFFFF;
+  --color-surface:    #FAFAFA;
+  --color-dark:       #18181B;
+  --color-danger:     #E5484D;
+  --color-success:    #30A46C;
+  --color-warning:    #F1A10D;
+
+  --font-sans: "Inter", sans-serif;
+  --font-nobel: "Inter", sans-serif;
+}
+
+.font-nobel {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  -webkit-font-smoothing: antialiased;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
